@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Story Book",
+    "title": "The Moon Who Lost Its Light and Slowly Learned How to Shine Again in the Dark",
+    "category": "Free",
+    "price": 0,
+    "image": "https://www.popsci.com/wp-content/uploads/2024/07/buy_physical_books.jpg?quality=85"
+  },
+  {
+    "id": 2,
+    "name": "Kids Story",
+    "title": "Bunny and the Missing Carrot: A Small Adventure That Taught a Big Life Lesson",
+    "category": "Free",
+    "price": 0,
+    "image": "https://www.popsci.com/wp-content/uploads/2024/07/buy_physical_books.jpg?quality=85"
+  },
+  {
+    "id": 3,
+    "name": "Fantasy Book",
+    "title": "The Secret Door in the Tree That Led to a Magical World Beyond Imagination",
+    "category": "Paid",
+    "price": 199,
+    "image": "https://www.popsci.com/wp-content/uploads/2024/07/buy_physical_books.jpg?quality=85"
+  },
+  {
+    "id": 4,
+    "name": "Moral Story",
+    "title": "Kindness Is My Superpower and a Simple Act That Can Truly Change the",
+    "category": "Free",
+    "price": 0,
+    "image": "https://www.popsci.com/wp-content/uploads/2024/07/buy_physical_books.jpg?quality=85"
+  },
+  {
+    "id": 5,
+    "name": "Adventure Story",
+    "title": "Journey to the Last Island Beyond the Maps and the Edges of Known Seas",
+    "category": "Paid",
+    "price": 249,
+    "image": "https://www.popsci.com/wp-content/uploads/2024/07/buy_physical_books.jpg?quality=85"
+  },
+  {
+    "id": 6,
+    "name": "Fun Story",
+    "title": "The Monster Who Was Afraid of the Dark but Learned to Be Brave at Heart",
+    "category": "Free",
+    "price": 0,
+    "image": "https://www.popsci.com/wp-content/uploads/2024/07/buy_physical_books.jpg?quality=85"
+  },
+  {
+    "id": 7,
+    "name": "Learning Book",
+    "title": "Small Steps and Big Dreams: Learning How Daily Effort Leads to Success",
+    "category": "Paid",
+    "price": 149,
+    "image": "https://www.popsci.com/wp-content/uploads/2024/07/buy_physical_books.jpg?quality=85"
+  },
+  {
+    "id": 8,
+    "name": "Animal Story",
+    "title": "The Honest Sparrow Who Taught the Forest the True Value of Honesty and Trust",
+    "category": "Free",
+    "price": 0,
+    "image": "https://www.popsci.com/wp-content/uploads/2024/07/buy_physical_books.jpg?quality=85"
+  },
+  {
+    "id": 9,
+    "name": "Magic Story",
+    "title": "The Boy Who Talked to Stars and Slowly Discovered His Hidden Destiny",
+    "category": "Paid",
+    "price": 299,
+    "image": "https://www.popsci.com/wp-content/uploads/2024/07/buy_physical_books.jpg?quality=85"
+  },
+  {
+    "id": 10,
+    "name": "Classic Story",
+    "title": "The Brave Little Ant Who Proved That Size Does Not Define True Strength",
+    "category": "Free",
+    "price": 0,
+    "image": "https://www.popsci.com/wp-content/uploads/2024/07/buy_physical_books.jpg?quality=85"
+  },
+  {
+    "id": 11,
+    "name": "Animal Story",
+    "title": "The Honest Sparrow and the Promise That Changed the Forest Forever",
+    "category": "Free",
+    "price": 0,
+    "image": "https://www.popsci.com/wp-content/uploads/2024/07/buy_physical_books.jpg?quality=85"
+  },
+  {
+    "id": 12,
+    "name": "Animal Story",
+    "title": "The Honest Sparrow’s Second Journey Across the Wide and Endless Blue Sky",
+    "category": "Free",
+    "price": 0,
+    "image": "https://www.popsci.com/wp-content/uploads/2024/07/buy_physical_books.jpg?quality=85"
+  }
+]
